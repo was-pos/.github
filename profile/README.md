@@ -27,13 +27,13 @@ A distributed, scalable POS platform designed around:
 
 | Language | % of codebase |
 |---|---|
-| Java | 54.0% |
-| TypeScript | 21.9% |
-| JavaScript | 8.4% |
+| Java | 53.9% |
+| TypeScript | 21.8% |
+| JavaScript | 8.3% |
 | Python | 7.9% |
 | HCL | 5.8% |
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
 <!--STATS_END-->
 
 ## 📫 Contact

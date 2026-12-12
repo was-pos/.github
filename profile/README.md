@@ -20,20 +20,20 @@ A distributed, scalable POS platform designed around:
 | Metric | Count |
 |---|---|
 | Public repos | 1 |
-| Private repos | 143 |
-| Total repos | 144 |
+| Private repos | 145 |
+| Total repos | 146 |
 
 **Top languages across all repos**
 
 | Language | % of codebase |
 |---|---|
-| Java | 53.9% |
-| TypeScript | 21.8% |
+| Java | 54.3% |
+| TypeScript | 21.6% |
 | JavaScript | 8.3% |
-| Python | 7.9% |
+| Python | 7.8% |
 | HCL | 5.8% |
 
-_Last updated: 2026-12-11_
+_Last updated: 2026-12-12_
 <!--STATS_END-->
 
 ## 📫 Contact
